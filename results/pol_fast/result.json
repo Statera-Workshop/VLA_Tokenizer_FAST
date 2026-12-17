@@ -1,0 +1,42 @@
+{
+  "model": "pol_fast",
+  "group": "POL",
+  "stage": "S-run",
+  "metric": "recon_R2_PushT",
+  "value": 0.998,
+  "baseline": 0.0,
+  "criteria": {
+    "metric_min": 0.9
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-17 11:59:55",
+  "extra": {
+    "item": "FAST_Action_Tokenization",
+    "repo": "lerobot/pusht_keypoints",
+    "source": "cache",
+    "obs_cols": [
+      "observation.state",
+      "observation.environment_state"
+    ],
+    "frames": 25650,
+    "train_episodes": 186,
+    "test_episodes": 20,
+    "train_chunks": 23219,
+    "test_chunks": 2431,
+    "obs_dim": 18,
+    "act_dim": 2,
+    "r2_universal": 0.998,
+    "tokens_per_chunk_universal": 5.2,
+    "r2_fitted": 0.998,
+    "tokens_per_chunk_fitted": 4.62,
+    "values_per_chunk": 32,
+    "peak_vram_gb": 0.0,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.002,
+  "end": "2026-12-17 12:00:01"
+}
