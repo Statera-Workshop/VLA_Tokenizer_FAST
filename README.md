@@ -1,8 +1,8 @@
 # VLA_Tokenizer_FAST
 
-**Phase 2 item `FAST_Action_Tokenization` - S-verification (works + converges on simple data) on FashionLetters36**
+**Phase 2 item `FAST_Action_Tokenization` - S-verification (works + converges on simple data) on LeRobot PushT action chunks**
 
-Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Working Group. This repository is at the **S level**: one setting, no tuning, seed 777 (other seeds where listed). It shows that the method runs and converges on the controlled FL36 data; it is not a benchmark, and differences smaller than the seed spread below are not evidence. The detailed verification (D) is added later.
+Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Working Group. This repository is at the **S level**: one setting, no tuning, seed 777 (other seeds where listed). It shows that the method runs and converges on the controlled data named above; it is not a benchmark, and differences smaller than the seed spread below are not evidence. The detailed verification (D) is added later.
 
 ## Status
 
@@ -37,10 +37,10 @@ cd code
 python policy_pusht.py --model fast --name pol_fast
 ```
 
-Environment of the results: RTX 4070 Laptop 8 GB, Ubuntu, PyTorch 2.5.1 + CUDA 12.4, torchvision 0.20.1. Detector, data, loss, post-processing and mAP50 come unchanged from Statera-Workshop/OD_Image_1-Stage_CenterNet (commit f323948); `code/` adds only the method and the per-step loss log.
+Environment of the results: RTX 4070 Laptop 8 GB, Ubuntu, PyTorch 2.5.1 + CUDA 12.4, torchvision 0.20.1. The FL36 generator comes from the OD repository cloned above; the other data are named in the Results heading.
 
 ## Limitations
 
 - S level: one seed per row, no hyper-parameter search, short schedules (CenterNet 30 epochs; official 140).
-- FL36 is synthetic and controlled; nothing here is a robot, Jetson or driving-stack result.
+- The data are small and controlled; nothing here is a robot, Jetson or driving-stack result.
 - Laptop GPU numbers (time, memory) are for reference only.
